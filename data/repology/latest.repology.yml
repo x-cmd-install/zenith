@@ -1,3 +1,147 @@
+- repo: alpine_3_18
+  subrepo: community
+  srcname: zenith
+  binname: zenith
+  visiblename: zenith
+  version: 0.14.0
+  origversion: 0.14.0-r0
+  status: outdated
+  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: zenith
+  binname: zenith
+  visiblename: zenith
+  version: 0.14.0
+  origversion: 0.14.0-r1
+  status: outdated
+  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: zenith
+  binname: zenith
+  visiblename: zenith
+  version: 0.14.1
+  origversion: 0.14.1-r0
+  status: outdated
+  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: zenith
+  binname: zenith
+  visiblename: zenith
+  version: 0.14.1
+  origversion: 0.14.1-r0
+  status: outdated
+  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: zenith
+  binname: zenith
+  visiblename: zenith
+  version: 0.14.1
+  origversion: 0.14.1-r0
+  status: outdated
+  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: zenith
+  binname: zenith
+  visiblename: zenith
+  version: 0.14.1
+  origversion: 0.14.1-r3
+  status: outdated
+  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: zenith
+  binname: zenith
+  visiblename: zenith
+  version: 0.14.1
+  origversion: 0.14.1-r4
+  status: outdated
+  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: zenith
+  binname: zenith
+  visiblename: zenith
+  version: 0.14.1
+  origversion: 0.14.1-r4
+  status: outdated
+  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: zenith
+  binname: zenith
+  visiblename: zenith
+  version: 0.14.1
+  origversion: 0.14.1-r4
+  status: outdated
+  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: altsisyphus
+  srcname: zenith
+  binnames:
+    - zenith
+    - zenith-debuginfo
+  visiblename: zenith
+  version: 0.15.1
+  origversion: 0.15.1-alt1
+  status: newest
+  summary: In terminal graphical metrics for your *nix system
+  maintainers:
+    - shad@altlinux.org
+  licenses:
+    - MIT
+  categories:
+    - Monitoring
+- repo: arch
+  subrepo: extra
+  srcname: zenith
+  binname: zenith
+  visiblename: zenith
+  version: 0.15.1
+  origversion: 0.15.1-1
+  status: newest
+  summary: Terminal system monitor with histograms
+  licenses:
+    - MIT
 - repo: aur
   srcname: zenith-bin
   binname: zenith-bin
@@ -9,6 +153,19 @@
   maintainers:
     - murlakatamenka@aur
     - wezm@aur
+  licenses:
+    - MIT
+- repo: aur
+  srcname: zenith-git
+  binname: zenith-git
+  visiblename: zenith-git
+  version: r364.3400294
+  origversion: r364.3400294-1
+  status: rolling
+  summary: In terminal graphical metrics for your *nix system written in Rust
+  maintainers:
+    - lesf0@aur
+    - sumwale@aur
   licenses:
     - MIT
 - repo: homebrew
@@ -70,6 +227,28 @@
   origversion: 0.15.1-1
   status: newest
   summary: Terminal system monitor with histograms
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: zenith
+  visiblename: zenith
+  version: 0.14.1
+  origversion: null
+  status: outdated
+  summary: Sort of like top or htop but with zoom-able charts, network, and disk usage
+  maintainers:
+    - contact@weijia.wang
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: zenith-nvidia
+  visiblename: zenith
+  version: 0.14.1
+  origversion: null
+  status: outdated
+  summary: Sort of like top or htop but with zoom-able charts, network, and disk usage, and NVIDIA GPU usage
+  maintainers:
+    - contact@weijia.wang
   licenses:
     - MIT
 - repo: nix_stable_24_11
@@ -238,169 +417,3 @@
     - BSD
   categories:
     - Text tools
-- repo: aur
-  srcname: zenith-git
-  binname: zenith-git
-  visiblename: zenith-git
-  version: r364.3400294
-  origversion: r364.3400294-1
-  status: rolling
-  summary: In terminal graphical metrics for your *nix system written in Rust
-  maintainers:
-    - lesf0@aur
-    - sumwale@aur
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: zenith
-  visiblename: zenith
-  version: 0.14.1
-  origversion: null
-  status: outdated
-  summary: Sort of like top or htop but with zoom-able charts, network, and disk usage
-  maintainers:
-    - contact@weijia.wang
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: zenith
-  binname: zenith
-  visiblename: zenith
-  version: 0.14.1
-  origversion: 0.14.1-r4
-  status: outdated
-  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: altsisyphus
-  srcname: zenith
-  binnames:
-    - zenith
-    - zenith-debuginfo
-  visiblename: zenith
-  version: 0.15.1
-  origversion: 0.15.1-alt1
-  status: newest
-  summary: In terminal graphical metrics for your *nix system
-  maintainers:
-    - shad@altlinux.org
-  licenses:
-    - MIT
-  categories:
-    - Monitoring
-- repo: arch
-  subrepo: extra
-  srcname: zenith
-  binname: zenith
-  visiblename: zenith
-  version: 0.15.1
-  origversion: 0.15.1-1
-  status: newest
-  summary: Terminal system monitor with histograms
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: zenith-nvidia
-  visiblename: zenith
-  version: 0.14.1
-  origversion: null
-  status: outdated
-  summary: Sort of like top or htop but with zoom-able charts, network, and disk usage, and NVIDIA GPU usage
-  maintainers:
-    - contact@weijia.wang
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: zenith
-  binname: zenith
-  visiblename: zenith
-  version: 0.14.0
-  origversion: 0.14.0-r0
-  status: outdated
-  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: zenith
-  binname: zenith
-  visiblename: zenith
-  version: 0.14.0
-  origversion: 0.14.0-r1
-  status: outdated
-  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: zenith
-  binname: zenith
-  visiblename: zenith
-  version: 0.14.1
-  origversion: 0.14.1-r0
-  status: outdated
-  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: zenith
-  binname: zenith
-  visiblename: zenith
-  version: 0.14.1
-  origversion: 0.14.1-r0
-  status: outdated
-  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: zenith
-  binname: zenith
-  visiblename: zenith
-  version: 0.14.1
-  origversion: 0.14.1-r0
-  status: outdated
-  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: zenith
-  binname: zenith
-  visiblename: zenith
-  version: 0.14.1
-  origversion: 0.14.1-r3
-  status: outdated
-  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: zenith
-  binname: zenith
-  visiblename: zenith
-  version: 0.14.1
-  origversion: 0.14.1-r4
-  status: outdated
-  summary: Sort of like htop but with zoom-able charts, CPU, GPU, network, disk usage
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
