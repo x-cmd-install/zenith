@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,080 · **Forks**: 87 · **Open issues**: 113 · **Contributors**: 23
+- **Stars**: 3,081 · **Forks**: 87 · **Open issues**: 113 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 0 | 1 | 0 | 1 | 0 | 1 |
-| last180d | 2026-06-21 | 1 | 3 | 0 | 2 | 1 | 6 |
-| 360d | 2025-12-23 | 5 | 12 | 0 | 5 | 4 | 34 |
-| last720d | 2024-12-28 | 5 | 17 | 0 | 8 | 5 | 71 |
+| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 0 | 1 | 0 | 1 | 0 | 1 |
+| last180d | 2026-06-22 | 1 | 3 | 0 | 2 | 1 | 6 |
+| 360d | 2025-12-24 | 5 | 12 | 0 | 5 | 4 | 34 |
+| last720d | 2024-12-29 | 5 | 16 | 0 | 8 | 5 | 71 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for zenith lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:33:27Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:24:36Z._
