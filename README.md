@@ -14,15 +14,15 @@ x install zenith
 
 ## Code insight
 
-Total: **6,010** lines of code across **32** files in the top 5 languages.
+Total: **5,964** lines of code across **32** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 5,767 | 155 | 546 | 24 |
+| Rust | 5,720 | 156 | 549 | 24 |
 | Makefile | 102 | 4 | 18 | 1 |
 | Sh | 96 | 16 | 22 | 4 |
-| Toml | 45 | 1 | 1 | 1 |
-| Markdown | 0 | 402 | 220 | 2 |
+| Toml | 46 | 1 | 1 | 1 |
+| Markdown | 0 | 411 | 224 | 2 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.15.2` (2026-12-24)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 3,082 · **Forks**: 88 · **Open issues**: 115 · **Contributors**: 24
+- **Stars**: 3,081 · **Forks**: 89 · **Open issues**: 115 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 86 · **Open PRs**: 0 · **Closed issues**: 75 · **Open issues**: 40 · **Commits**: 606
+- **Releases**: 27 · **Merged PRs**: 88 · **Open PRs**: 0 · **Closed issues**: 75 · **Open issues**: 40 · **Commits**: 622
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 11 | 0 | 1 | 1 | 24 |
-| last60d | 2026-10-26 | 1 | 11 | 0 | 1 | 1 | 24 |
-| 90d | 2026-09-26 | 1 | 12 | 0 | 2 | 1 | 25 |
-| last180d | 2026-06-28 | 2 | 14 | 0 | 3 | 2 | 30 |
-| 360d | 2025-12-30 | 6 | 22 | 0 | 6 | 5 | 57 |
-| last720d | 2025-01-04 | 6 | 27 | 0 | 9 | 6 | 96 |
+| 30d | 2026-11-26 | 1 | 13 | 0 | 1 | 1 | 38 |
+| last60d | 2026-10-27 | 1 | 13 | 0 | 1 | 1 | 38 |
+| 90d | 2026-09-27 | 1 | 14 | 0 | 2 | 1 | 39 |
+| last180d | 2026-06-29 | 2 | 16 | 0 | 3 | 2 | 44 |
+| 360d | 2025-12-31 | 4 | 24 | 0 | 6 | 5 | 71 |
+| last720d | 2025-01-05 | 6 | 29 | 0 | 9 | 6 | 112 |
 
 ## Release assets
 
@@ -81,18 +81,6 @@ Lowest-scoring checks:
 | [zenith_0.15.2-1_amd64.deb](https://github.com/bvaisvil/zenith/releases/download/0.15.2/zenith_0.15.2-1_amd64.deb) | 775.7 KiB | `runtime/deb/amd64` |
 | [zenith_0.15.2-1_amd64.deb.sha256](https://github.com/bvaisvil/zenith/releases/download/0.15.2/zenith_0.15.2-1_amd64.deb.sha256) | 92 B | `other` |
 
-## Distribution status
-
-Reported by **37** distros on [repology.org](https://repology.org/project/zenith). **11** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.15.1` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.15.1` | ✅ latest |
-| Alpine edge | `0.14.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.15.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for zenith lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `zenith` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +90,4 @@ Install metadata for zenith lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:21:04Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:08:48Z._
